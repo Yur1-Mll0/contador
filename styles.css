@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f8c676a9;
+    color: #142640;
+    padding-bottom: 90px;
+}
+
+/* CABEÇALHO */
+
+.header {
+    background: linear-gradient(135deg, #0b2241, #2973ce);
+    color: white;
+    padding: 25px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 170px;
+}
+
+.header h1 {
+    font-size: 29px;
+    color: #daa83d;
+}
+
+.header p {
+    font-size: 15px;
+    margin-top: 1px;
+    color: #e04242;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 18px;
+}
+
+/* TOTAL ARRECADADO */
+
+.total-card {
+    background: #142b49;
+    color: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+.total-card p {
+    font-size: 17px;
+}
+
+.total-card h2 {
+    font-size: 34px;
+    margin: 8px 0;
+    color: #ce991d;
+}
+
+.total-card small {
+    color: #d5dce5;
+}
+
+/* SEÇÕES DE DINHEIRO */
+
+.money-section {
+    background: white;
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.money-section h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
+    color: #142b49;
+    margin-left: 10px;
+}
+
+/* GRADE DE NOTAS E MOEDAS */
+
+.money-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+/* CARTÃO INDIVIDUAL */
+
+.money-card {
+    background: #f7f7f7;
+    border-radius: 13px;
+    padding: 14px 8px;
+    text-align: center;
+    border: 1px solid #eaeaea;
+}
+
+.money-card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.money-card input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    text-align: center;
+    font-size: 21px;
+    font-weight: bold;
+    color: #142b49;
+    background: white;
+    outline: none;
+}
+
+.money-card input:focus {
+    border-color: #c59b42;
+    box-shadow: 0 0 0 2px #c59b4222;
+}
+
+.subtotal {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    color: #183b62;
+}
+
+/* BOTÕES */
+
+.actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.btn {
+    padding: 16px 10px;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.primary {
+    background: #142b49;
+    color: white;
+}
+
+.secondary {
+    background: white;
+    color: #142b49;
+    border: 2px solid #142b49;
+}
+
+.danger {
+    background: #bd3535;
+    color: white;
+}
+
+/* HISTÓRICO */
+
+.history-section {
+    background: white;
+    padding: 18px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.history-section h2 {
+    margin-bottom: 15px;
+}
+
+.history-item {
+    border-bottom: 1px solid #eee;
+    padding: 12px 0;
+}
+
+.history-item strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.history-item small {
+    color: #777;
+}
+
+.hidden {
+    display: none;
+}
+
+/* COMPUTADORES E TABLETS */
+
+@media (min-width: 700px) {
+
+    .money-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .header {
+        padding: 30px calc((100% - 850px) / 2);
+    }
+
+    .container {
+        padding: 30px;
+    }
+
+    .bottom-nav {
+        position: static;
+        justify-content: center;
+        gap: 100px;
+    }
+
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 360px) {
+
+    .container {
+        padding: 10px;
+    }
+
+    .money-section {
+        padding: 12px;
+    }
+
+    .money-grid {
+        gap: 8px;
+    }
+
+    .money-card h3 {
+        font-size: 14px;
+    }
+
+    .total-card h2 {
+        font-size: 28px;
+    }
+
+    .btn {
+        font-size: 13px;
+    }
+
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+
+    <title>CountBless</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <img src="images/Adventista Logo.svg.png" alt="" class="logo">
+        <div>
+            <h1>CountBless</h1>
+            <p>Igreja Adventista do Sétimo Dia</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- TOTAL ARRECADADO -->
+        <section class="total-card">
+            <p>Total Arrecadado</p>
+            <h2 id="total">R$ 0,00</h2>
+            <small id="atualizacao">Contagem em andamento</small>
+        </section>
+
+        <!-- NOTAS -->
+        <section class="money-section">
+            <h2>Notas</h2>
+            <div id="notas" class="money-grid"></div>
+        </section>
+
+        <!-- MOEDAS -->
+        <section class="money-section">
+            <h2>Moedas</h2>
+            <div id="moedas" class="money-grid"></div>
+        </section>
+
+        <!-- BOTÕES -->
+        <section class="actions">
+
+            <button id="salvar" class="btn primary">
+                <ion-icon name="bookmark"></ion-icon> Salvar Contagem
+            </button>
+
+            <button id="historico" class="btn primary">
+                <ion-icon name="browsers"></ion-icon> Histórico
+            </button>
+
+            <button id="imprimir" class="btn secondary">
+                <ion-icon name="print"></ion-icon> Imprimir Relatório
+            </button>
+
+            <button id="zerar" class="btn danger">
+                <ion-icon name="refresh-outline"></ion-icon> Zerar Contagem
+            </button>
+
+        </section>
+
+        <!-- HISTÓRICO -->
+        <section id="historico-area" class="history-section hidden">
+            <h2>Últimas Contagens</h2>
+            <div id="lista-historico"></div>
+        </section>
+
+    </main>
+
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+
+    <script src="index.js">
+    </script>
+
+</body>
+</html>
